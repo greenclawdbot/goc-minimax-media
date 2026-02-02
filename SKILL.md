@@ -1,5 +1,5 @@
 ---
-name: minimax-media
+name: goc-minimax-media
 description: Generate speech, video, and music using MiniMax API models. Use when user wants to create audio clips, voiceovers, videos, or music from text prompts. Supports Discord attachment upload for generated media.
 ---
 
